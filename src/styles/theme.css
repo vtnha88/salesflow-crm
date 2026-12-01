@@ -1,0 +1,138 @@
+/*
+ * SalesFlow design tokens.
+ * ---------------------------------------------------------------
+ * All colors are defined once here as CSS variables and consumed
+ * through Tailwind utilities (bg-primary, text-muted-foreground…).
+ * To rebrand, change --primary / --primary-soft / --ring and the
+ * chart palette. See docs/CUSTOMIZATION.md.
+ */
+
+:root {
+  --font-family-sans: "Urbanist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-family-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+
+  --radius: 0.625rem;
+
+  /* Surfaces */
+  --background: oklch(0.985 0.002 264);
+  --foreground: oklch(0.21 0.03 265);
+  --surface: oklch(1 0 0);
+  --surface-muted: oklch(0.97 0.004 264);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--foreground);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--foreground);
+
+  /* Brand – orange */
+  --primary: #f0a07a;
+  --primary-foreground: oklch(0.99 0 0);
+  --primary-soft: #fde8d8;
+
+  --secondary: oklch(0.96 0.006 264);
+  --secondary-foreground: oklch(0.27 0.03 265);
+  --muted: oklch(0.965 0.005 264);
+  --muted-foreground: oklch(0.54 0.025 262);
+  --accent: oklch(0.955 0.01 270);
+  --accent-foreground: oklch(0.25 0.03 265);
+
+  --border: oklch(0.922 0.007 264);
+  --input: oklch(0.9 0.009 264);
+  --ring: #f0a07a;
+
+  /* Semantic */
+  --success: oklch(0.6 0.14 155);
+  --success-soft: oklch(0.96 0.04 155);
+  --warning: oklch(0.7 0.15 70);
+  --warning-soft: oklch(0.97 0.05 85);
+  --danger: oklch(0.6 0.21 25);
+  --danger-soft: oklch(0.96 0.03 20);
+  --info: oklch(0.6 0.15 240);
+  --info-soft: oklch(0.96 0.03 240);
+
+  /* Data visualization */
+  --chart-1: #f0a07a;
+  --chart-2: oklch(0.7 0.13 200);
+  --chart-3: oklch(0.72 0.15 150);
+  --chart-4: oklch(0.78 0.14 75);
+  --chart-5: oklch(0.65 0.2 15);
+  --chart-6: oklch(0.7 0.14 310);
+  --chart-grid: oklch(0.93 0.006 264);
+
+  /* Sidebar */
+  --sidebar: oklch(0.99 0.002 264);
+  --sidebar-foreground: oklch(0.35 0.03 265);
+  --sidebar-muted: oklch(0.58 0.02 262);
+  --sidebar-accent: oklch(0.955 0.012 272);
+  --sidebar-border: oklch(0.925 0.007 264);
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px 0 oklch(0.2 0.03 265 / 0.05);
+  --shadow-card: 0 1px 2px 0 oklch(0.2 0.03 265 / 0.04), 0 1px 3px 0 oklch(0.2 0.03 265 / 0.04);
+  --shadow-pop: 0 10px 38px -10px oklch(0.2 0.03 265 / 0.2), 0 10px 20px -15px oklch(0.2 0.03 265 / 0.15);
+}
+
+.dark {
+  --background: oklch(0.155 0.012 270);
+  --foreground: oklch(0.95 0.005 264);
+  --surface: oklch(0.19 0.014 270);
+  --surface-muted: oklch(0.215 0.014 270);
+  --card: oklch(0.19 0.014 270);
+  --card-foreground: var(--foreground);
+  --popover: oklch(0.21 0.015 270);
+  --popover-foreground: var(--foreground);
+
+  --primary: #f0a07a;
+  --primary-foreground: oklch(0.99 0 0);
+  --primary-soft: #fde8d8;
+
+  --secondary: oklch(0.245 0.015 270);
+  --secondary-foreground: oklch(0.92 0.005 264);
+  --muted: oklch(0.235 0.014 270);
+  --muted-foreground: oklch(0.68 0.02 264);
+  --accent: oklch(0.255 0.02 272);
+  --accent-foreground: oklch(0.95 0.005 264);
+
+  --border: oklch(0.28 0.015 270);
+  --input: oklch(0.31 0.016 270);
+  --ring: #f0a07a;
+
+  --success: oklch(0.7 0.14 155);
+  --success-soft: oklch(0.28 0.05 155);
+  --warning: oklch(0.78 0.14 75);
+  --warning-soft: oklch(0.3 0.05 75);
+  --danger: oklch(0.68 0.19 22);
+  --danger-soft: oklch(0.29 0.06 22);
+  --info: oklch(0.7 0.13 240);
+  --info-soft: oklch(0.28 0.05 240);
+
+  --chart-1: #f0a07a;
+  --chart-2: oklch(0.74 0.12 200);
+  --chart-3: oklch(0.74 0.14 152);
+  --chart-4: oklch(0.8 0.13 78);
+  --chart-5: oklch(0.7 0.18 18);
+  --chart-6: oklch(0.72 0.13 310);
+  --chart-grid: oklch(0.27 0.014 270);
+
+  --sidebar: oklch(0.17 0.013 270);
+  --sidebar-foreground: oklch(0.85 0.01 264);
+  --sidebar-muted: oklch(0.6 0.02 264);
+  --sidebar-accent: oklch(0.245 0.02 272);
+  --sidebar-border: oklch(0.255 0.014 270);
+
+  --shadow-xs: 0 1px 2px 0 oklch(0 0 0 / 0.3);
+  --shadow-card: 0 1px 2px 0 oklch(0 0 0 / 0.3);
+  --shadow-pop: 0 12px 40px -12px oklch(0 0 0 / 0.6);
+}
+
+/* Optional accent presets, selectable in Settings → Appearance */
+[data-accent="blue"] { --primary: oklch(0.55 0.19 255); --ring: oklch(0.6 0.17 255); --primary-soft: oklch(0.95 0.03 255); --chart-1: oklch(0.55 0.19 255); }
+[data-accent="emerald"] { --primary: oklch(0.56 0.13 163); --ring: oklch(0.6 0.13 163); --primary-soft: oklch(0.95 0.04 163); --chart-1: oklch(0.56 0.13 163); }
+[data-accent="rose"] { --primary: oklch(0.58 0.2 12); --ring: oklch(0.62 0.18 12); --primary-soft: oklch(0.96 0.03 12); --chart-1: oklch(0.58 0.2 12); }
+[data-accent="amber"] { --primary: oklch(0.64 0.16 55); --ring: oklch(0.68 0.15 55); --primary-soft: oklch(0.96 0.04 70); --chart-1: oklch(0.64 0.16 55); }
+.dark[data-accent="blue"] { --primary: oklch(0.66 0.16 255); --primary-soft: oklch(0.28 0.06 255); }
+.dark[data-accent="emerald"] { --primary: oklch(0.7 0.13 163); --primary-soft: oklch(0.28 0.05 163); }
+.dark[data-accent="rose"] { --primary: oklch(0.68 0.18 12); --primary-soft: oklch(0.29 0.06 12); }
+.dark[data-accent="amber"] { --primary: oklch(0.74 0.15 60); --primary-soft: oklch(0.3 0.05 60); }
+
+/* Density preset */
+[data-density="compact"] { --radius: 0.5rem; }

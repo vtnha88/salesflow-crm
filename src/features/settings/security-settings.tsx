@@ -11,7 +11,7 @@ import { Input } from "@/shared/components/ui/input";
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/shared/components/ui/dialog";
 import { FormField, Field } from "@/shared/components/forms/form-field";
 import { FadeIn } from "@/shared/components/motion";
-import { PasswordStrength } from "@/pages/auth/auth-shared";
+import { PasswordStrength } from "@/features/auth/auth-shared";
 import { formatRelative } from "@/shared/utils/format";
 import { SettingToggle, SettingsCard } from "./settings-card";
 

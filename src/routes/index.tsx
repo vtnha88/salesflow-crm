@@ -8,100 +8,100 @@ import { AppLayout } from "@/layouts/app-layout";
 import { AuthLayout } from "@/layouts/auth-layout";
 import { BlankLayout } from "@/layouts/blank-layout";
 import { SettingsLayout } from "@/layouts/settings-layout";
-import { RouteError } from "@/pages/utility/route-error";
+import { RouteError } from "@/features/utility";
 
 /** Lazy-load a named page export (modules may also export helpers). */
 const page = <T,>(loader: () => Promise<T>, name: keyof T & string) =>
   lazy(() => loader().then((m) => ({ default: m[name] as unknown as React.ComponentType })));
 
 /* Dashboards */
-const SalesOverview = page(() => import("@/pages/dashboards/sales-overview"), "SalesOverviewPage");
-const SalesAnalytics = page(() => import("@/pages/dashboards/sales-analytics"), "SalesAnalyticsPage");
-const RevenueDashboard = page(() => import("@/pages/dashboards/revenue-dashboard"), "RevenueDashboardPage");
-const ActivityDashboard = page(() => import("@/pages/dashboards/activity-dashboard"), "ActivityDashboardPage");
+const SalesOverview = page(() => import("@/features/dashboards"), "SalesOverviewPage");
+const SalesAnalytics = page(() => import("@/features/dashboards"), "SalesAnalyticsPage");
+const RevenueDashboard = page(() => import("@/features/dashboards"), "RevenueDashboardPage");
+const ActivityDashboard = page(() => import("@/features/dashboards"), "ActivityDashboardPage");
 /* Leads */
-const LeadList = page(() => import("@/pages/leads/lead-list"), "LeadListPage");
-const LeadGrid = page(() => import("@/pages/leads/lead-grid"), "LeadGridPage");
-const LeadDetails = page(() => import("@/pages/leads/lead-details"), "LeadDetailsPage");
-const LeadCreate = page(() => import("@/pages/leads/lead-form-page"), "LeadCreatePage");
-const LeadEdit = page(() => import("@/pages/leads/lead-form-page"), "LeadEditPage");
-const LeadImport = page(() => import("@/pages/leads/lead-import"), "LeadImportPage");
+const LeadList = page(() => import("@/features/leads"), "LeadListPage");
+const LeadGrid = page(() => import("@/features/leads"), "LeadGridPage");
+const LeadDetails = page(() => import("@/features/leads"), "LeadDetailsPage");
+const LeadCreate = page(() => import("@/features/leads"), "LeadCreatePage");
+const LeadEdit = page(() => import("@/features/leads"), "LeadEditPage");
+const LeadImport = page(() => import("@/features/leads"), "LeadImportPage");
 /* Contacts */
-const ContactList = page(() => import("@/pages/contacts/contact-list"), "ContactListPage");
-const ContactGrid = page(() => import("@/pages/contacts/contact-grid"), "ContactGridPage");
-const ContactDetails = page(() => import("@/pages/contacts/contact-details"), "ContactDetailsPage");
-const ContactCreate = page(() => import("@/pages/contacts/contact-form-page"), "ContactCreatePage");
-const ContactEdit = page(() => import("@/pages/contacts/contact-form-page"), "ContactEditPage");
+const ContactList = page(() => import("@/features/contacts"), "ContactListPage");
+const ContactGrid = page(() => import("@/features/contacts"), "ContactGridPage");
+const ContactDetails = page(() => import("@/features/contacts"), "ContactDetailsPage");
+const ContactCreate = page(() => import("@/features/contacts"), "ContactCreatePage");
+const ContactEdit = page(() => import("@/features/contacts"), "ContactEditPage");
 /* Companies */
-const CompanyList = page(() => import("@/pages/companies/company-list"), "CompanyListPage");
-const CompanyGrid = page(() => import("@/pages/companies/company-grid"), "CompanyGridPage");
-const CompanyDetails = page(() => import("@/pages/companies/company-details"), "CompanyDetailsPage");
-const CompanyCreate = page(() => import("@/pages/companies/company-form-page"), "CompanyCreatePage");
-const CompanyEdit = page(() => import("@/pages/companies/company-form-page"), "CompanyEditPage");
+const CompanyList = page(() => import("@/features/companies"), "CompanyListPage");
+const CompanyGrid = page(() => import("@/features/companies"), "CompanyGridPage");
+const CompanyDetails = page(() => import("@/features/companies"), "CompanyDetailsPage");
+const CompanyCreate = page(() => import("@/features/companies"), "CompanyCreatePage");
+const CompanyEdit = page(() => import("@/features/companies"), "CompanyEditPage");
 /* Customers */
-const CustomerList = page(() => import("@/pages/customers/customer-list"), "CustomerListPage");
-const CustomerDetails = page(() => import("@/pages/customers/customer-details"), "CustomerDetailsPage");
-const CustomerCreate = page(() => import("@/pages/customers/customer-form-page"), "CustomerCreatePage");
-const CustomerEdit = page(() => import("@/pages/customers/customer-form-page"), "CustomerEditPage");
+const CustomerList = page(() => import("@/features/customers"), "CustomerListPage");
+const CustomerDetails = page(() => import("@/features/customers"), "CustomerDetailsPage");
+const CustomerCreate = page(() => import("@/features/customers"), "CustomerCreatePage");
+const CustomerEdit = page(() => import("@/features/customers"), "CustomerEditPage");
 /* Deals & pipeline */
-const DealList = page(() => import("@/pages/deals/deal-list"), "DealListPage");
-const DealDetails = page(() => import("@/pages/deals/deal-details"), "DealDetailsPage");
-const DealCreate = page(() => import("@/pages/deals/deal-form-page"), "DealCreatePage");
-const DealEdit = page(() => import("@/pages/deals/deal-form-page"), "DealEditPage");
-const PipelineBoard = page(() => import("@/pages/pipeline/pipeline-board"), "PipelineBoardPage");
-const PipelineAnalytics = page(() => import("@/pages/pipeline/pipeline-analytics"), "PipelineAnalyticsPage");
-const PipelineSettings = page(() => import("@/pages/pipeline/pipeline-settings"), "PipelineSettingsPage");
+const DealList = page(() => import("@/features/deals"), "DealListPage");
+const DealDetails = page(() => import("@/features/deals"), "DealDetailsPage");
+const DealCreate = page(() => import("@/features/deals"), "DealCreatePage");
+const DealEdit = page(() => import("@/features/deals"), "DealEditPage");
+const PipelineBoard = page(() => import("@/features/pipeline"), "PipelineBoardPage");
+const PipelineAnalytics = page(() => import("@/features/pipeline"), "PipelineAnalyticsPage");
+const PipelineSettings = page(() => import("@/features/pipeline"), "PipelineSettingsPage");
 /* Tasks & activities */
-const TaskList = page(() => import("@/pages/tasks/task-list"), "TaskListPage");
-const TaskBoard = page(() => import("@/pages/tasks/task-board"), "TaskBoardPage");
-const TaskDetails = page(() => import("@/pages/tasks/task-details"), "TaskDetailsPage");
-const TaskCreate = page(() => import("@/pages/tasks/task-create"), "TaskCreatePage");
-const ActivityTimelinePage = page(() => import("@/pages/activities/activity-timeline"), "ActivityTimelinePage");
-const ActivityList = page(() => import("@/pages/activities/activity-list"), "ActivityListPage");
-const ActivityDetails = page(() => import("@/pages/activities/activity-details"), "ActivityDetailsPage");
+const TaskList = page(() => import("@/features/tasks"), "TaskListPage");
+const TaskBoard = page(() => import("@/features/tasks"), "TaskBoardPage");
+const TaskDetails = page(() => import("@/features/tasks"), "TaskDetailsPage");
+const TaskCreate = page(() => import("@/features/tasks"), "TaskCreatePage");
+const ActivityTimelinePage = page(() => import("@/features/activities"), "ActivityTimelinePage");
+const ActivityList = page(() => import("@/features/activities"), "ActivityListPage");
+const ActivityDetails = page(() => import("@/features/activities"), "ActivityDetailsPage");
 /* Calendar */
-const CalendarMonth = page(() => import("@/pages/calendar/calendar-pages"), "CalendarMonthPage");
-const CalendarWeek = page(() => import("@/pages/calendar/calendar-pages"), "CalendarWeekPage");
-const CalendarDay = page(() => import("@/pages/calendar/calendar-pages"), "CalendarDayPage");
-const MeetingDetails = page(() => import("@/pages/calendar/meeting-details"), "MeetingDetailsPage");
+const CalendarMonth = page(() => import("@/features/calendar"), "CalendarMonthPage");
+const CalendarWeek = page(() => import("@/features/calendar"), "CalendarWeekPage");
+const CalendarDay = page(() => import("@/features/calendar"), "CalendarDayPage");
+const MeetingDetails = page(() => import("@/features/calendar"), "MeetingDetailsPage");
 /* Products */
-const ProductList = page(() => import("@/pages/products/product-list"), "ProductListPage");
-const ProductDetails = page(() => import("@/pages/products/product-details"), "ProductDetailsPage");
-const ProductCreate = page(() => import("@/pages/products/product-form-page"), "ProductCreatePage");
-const ProductEdit = page(() => import("@/pages/products/product-form-page"), "ProductEditPage");
+const ProductList = page(() => import("@/features/products"), "ProductListPage");
+const ProductDetails = page(() => import("@/features/products"), "ProductDetailsPage");
+const ProductCreate = page(() => import("@/features/products"), "ProductCreatePage");
+const ProductEdit = page(() => import("@/features/products"), "ProductEditPage");
 /* Reports */
-const SalesReport = page(() => import("@/pages/reports/report-pages"), "SalesReportPage");
-const RevenueReport = page(() => import("@/pages/reports/report-pages"), "RevenueReportPage");
-const LeadReport = page(() => import("@/pages/reports/report-pages"), "LeadReportPage");
-const ConversionReport = page(() => import("@/pages/reports/report-pages"), "ConversionReportPage");
-const PerformanceReport = page(() => import("@/pages/reports/report-pages"), "PerformanceReportPage");
+const SalesReport = page(() => import("@/features/reports"), "SalesReportPage");
+const RevenueReport = page(() => import("@/features/reports"), "RevenueReportPage");
+const LeadReport = page(() => import("@/features/reports"), "LeadReportPage");
+const ConversionReport = page(() => import("@/features/reports"), "ConversionReportPage");
+const PerformanceReport = page(() => import("@/features/reports"), "PerformanceReportPage");
 /* Team, users, roles */
-const TeamMembers = page(() => import("@/pages/team/team-members"), "TeamMembersPage");
-const MemberDetails = page(() => import("@/pages/team/member-details"), "MemberDetailsPage");
-const UserList = page(() => import("@/pages/users/user-list"), "UserListPage");
-const UserDetails = page(() => import("@/pages/users/user-details"), "UserDetailsPage");
-const Roles = page(() => import("@/pages/roles/roles-permissions"), "RolesPermissionsPage");
+const TeamMembers = page(() => import("@/features/team"), "TeamMembersPage");
+const MemberDetails = page(() => import("@/features/team"), "MemberDetailsPage");
+const UserList = page(() => import("@/features/users"), "UserListPage");
+const UserDetails = page(() => import("@/features/users"), "UserDetailsPage");
+const Roles = page(() => import("@/features/roles"), "RolesPermissionsPage");
 /* Settings */
-const ProfileSettings = page(() => import("@/pages/settings/profile-settings"), "ProfileSettingsPage");
-const AccountSettings = page(() => import("@/pages/settings/account-settings"), "AccountSettingsPage");
-const GeneralSettings = page(() => import("@/pages/settings/general-settings"), "GeneralSettingsPage");
-const NotificationSettings = page(() => import("@/pages/settings/notification-settings"), "NotificationSettingsPage");
-const SecuritySettings = page(() => import("@/pages/settings/security-settings"), "SecuritySettingsPage");
-const AppearanceSettings = page(() => import("@/pages/settings/appearance-settings"), "AppearanceSettingsPage");
+const ProfileSettings = page(() => import("@/features/settings"), "ProfileSettingsPage");
+const AccountSettings = page(() => import("@/features/settings"), "AccountSettingsPage");
+const GeneralSettings = page(() => import("@/features/settings"), "GeneralSettingsPage");
+const NotificationSettings = page(() => import("@/features/settings"), "NotificationSettingsPage");
+const SecuritySettings = page(() => import("@/features/settings"), "SecuritySettingsPage");
+const AppearanceSettings = page(() => import("@/features/settings"), "AppearanceSettingsPage");
 /* Auth */
-const Login = page(() => import("@/pages/auth/login"), "LoginPage");
-const Register = page(() => import("@/pages/auth/register"), "RegisterPage");
-const ForgotPassword = page(() => import("@/pages/auth/forgot-password"), "ForgotPasswordPage");
-const ResetPassword = page(() => import("@/pages/auth/reset-password"), "ResetPasswordPage");
-const VerifyEmail = page(() => import("@/pages/auth/verify-email"), "VerifyEmailPage");
-const LockScreen = page(() => import("@/pages/auth/lock-screen"), "LockScreenPage");
+const Login = page(() => import("@/features/auth"), "LoginPage");
+const Register = page(() => import("@/features/auth"), "RegisterPage");
+const ForgotPassword = page(() => import("@/features/auth"), "ForgotPasswordPage");
+const ResetPassword = page(() => import("@/features/auth"), "ResetPasswordPage");
+const VerifyEmail = page(() => import("@/features/auth"), "VerifyEmailPage");
+const LockScreen = page(() => import("@/features/auth"), "LockScreenPage");
 /* Utility */
-const NotFound = page(() => import("@/pages/utility/error-pages"), "NotFoundPage");
-const ServerError = page(() => import("@/pages/utility/error-pages"), "ServerErrorPage");
-const Maintenance = page(() => import("@/pages/utility/status-pages"), "MaintenancePage");
-const ComingSoon = page(() => import("@/pages/utility/status-pages"), "ComingSoonPage");
-const EmptyStates = page(() => import("@/pages/utility/empty-states"), "EmptyStatesPage");
-const Components = page(() => import("@/pages/utility/components-showcase"), "ComponentsShowcasePage");
+const NotFound = page(() => import("@/features/utility"), "NotFoundPage");
+const ServerError = page(() => import("@/features/utility"), "ServerErrorPage");
+const Maintenance = page(() => import("@/features/utility"), "MaintenancePage");
+const ComingSoon = page(() => import("@/features/utility"), "ComingSoonPage");
+const EmptyStates = page(() => import("@/features/utility"), "EmptyStatesPage");
+const Components = page(() => import("@/features/utility"), "ComponentsShowcasePage");
 
 export const router = createBrowserRouter([
   {

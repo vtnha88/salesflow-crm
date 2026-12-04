@@ -16,7 +16,6 @@ export const meetingService = createCrudService("meetings", "mt");
 export const productService = createCrudService("products", "pr");
 export const userService = createCrudService("users", "u");
 export const roleService = createCrudService("roles", "role");
-export const notificationService = createCrudService("notifications", "n");
 
 export { authService } from "./auth";
-export { delay, newId } from "./crud";
+export { newId } from "./crud";

@@ -1,19 +1,19 @@
 import { Link, useParams } from "react-router-dom";
 import { Clock, Mail, MapPin, Phone, Settings, Target } from "lucide-react";
 import { format, subMonths } from "date-fns";
-import { DetailCrumbs } from "@/components/navigation/page-header";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/primitives";
-import { EntityAvatar } from "@/components/crm/entity-avatar";
-import { ActivityTimeline, DealCard, ProfileHeader, TaskCard } from "@/components/crm/crm-widgets";
-import { RecordNotFound } from "@/components/crm/record-helpers";
-import { ChartCard } from "@/components/charts/chart-card";
-import { AreaChart, ProgressRing } from "@/components/charts/charts";
-import { FadeIn } from "@/components/motion";
-import { useCollection, useLookup, useRecord } from "@/hooks/use-data";
-import { formatCurrency, formatRelative } from "@/utils/format";
+import { DetailCrumbs } from "@/shared/components/navigation/page-header";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Badge } from "@/shared/components/ui/badge";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/shared/components/ui/primitives";
+import { EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { ActivityTimeline, DealCard, ProfileHeader, TaskCard } from "@/shared/components/crm/crm-widgets";
+import { RecordNotFound } from "@/shared/components/crm/record-helpers";
+import { ChartCard } from "@/shared/components/charts/chart-card";
+import { AreaChart, ProgressRing } from "@/shared/components/charts/charts";
+import { FadeIn } from "@/shared/components/motion";
+import { useCollection, useLookup, useRecord } from "@/shared/hooks/use-data";
+import { formatCurrency, formatRelative } from "@/shared/utils/format";
 
 export function MemberDetailsPage() {
   const { id } = useParams();

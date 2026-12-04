@@ -1,8 +1,8 @@
 import { Check, Monitor, Moon, Sun } from "lucide-react";
-import { useThemeStore, type AccentColor, type ThemeMode } from "@/stores/ui-store";
-import { useLayoutStore } from "@/stores/ui-store";
-import { FadeIn } from "@/components/motion";
-import { cn } from "@/utils/cn";
+import { useThemeStore, type AccentColor, type ThemeMode } from "@/shared/stores/ui-store";
+import { useLayoutStore } from "@/shared/stores/ui-store";
+import { FadeIn } from "@/shared/components/motion";
+import { cn } from "@/shared/utils/cn";
 import { SettingToggle, SettingsCard } from "./settings-card";
 
 const MODES: { value: ThemeMode; label: string; icon: typeof Sun }[] = [

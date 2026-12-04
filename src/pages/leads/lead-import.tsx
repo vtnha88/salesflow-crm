@@ -2,18 +2,18 @@ import { useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { AlertTriangle, ArrowLeft, ArrowRight, Check, CheckCircle2, Download, FileSpreadsheet } from "lucide-react";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Select } from "@/components/ui/select";
-import { Alert } from "@/components/ui/feedback";
-import { Switch, Label } from "@/components/ui/primitives";
-import { FileUpload, type UploadedFile } from "@/components/forms/file-upload";
-import { downloadCsv, parseCsv, toCsv } from "@/utils/csv";
-import { leadService } from "@/services";
-import { SOURCES } from "@/mocks/_seed";
-import type { Lead, LeadSource } from "@/types";
-import { cn } from "@/utils/cn";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Select } from "@/shared/components/ui/select";
+import { Alert } from "@/shared/components/ui/feedback";
+import { Switch, Label } from "@/shared/components/ui/primitives";
+import { FileUpload, type UploadedFile } from "@/shared/components/forms/file-upload";
+import { downloadCsv, parseCsv, toCsv } from "@/shared/utils/csv";
+import { leadService } from '@/shared/services';
+import { SOURCES } from "@/shared/mocks/_seed";
+import type { Lead, LeadSource } from "@/shared/types";
+import { cn } from "@/shared/utils/cn";
 
 const FIELDS: { key: keyof Lead; label: string; required?: boolean }[] = [
   { key: "name", label: "Full name", required: true },

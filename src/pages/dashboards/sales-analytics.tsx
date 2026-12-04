@@ -1,18 +1,18 @@
 import { useMemo, useState } from "react";
 import { Clock, Gauge, Percent, Target } from "lucide-react";
-import { PageHeader } from "@/components/navigation/page-header";
-import { ChartCard } from "@/components/charts/chart-card";
-import { BarChart, ComparisonChart, DonutChart, FunnelChart, LineChart } from "@/components/charts/charts";
-import { DateRangePicker, useDateRange } from "@/components/forms/date-pickers";
-import { Select } from "@/components/ui/select";
-import { Card } from "@/components/ui/card";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/primitives";
-import { TrendBadge } from "@/components/crm/stat-card";
-import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion";
-import { analyticsService, countBy } from "@/services/analytics";
-import { useCollection } from "@/hooks/use-data";
-import { formatNumber } from "@/utils/format";
-import { cn } from "@/utils/cn";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { ChartCard } from "@/shared/components/charts/chart-card";
+import { BarChart, ComparisonChart, DonutChart, FunnelChart, LineChart } from "@/shared/components/charts/charts";
+import { DateRangePicker, useDateRange } from "@/shared/components/forms/date-pickers";
+import { Select } from "@/shared/components/ui/select";
+import { Card } from "@/shared/components/ui/card";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/shared/components/ui/primitives";
+import { TrendBadge } from "@/shared/components/crm/stat-card";
+import { FadeIn, StaggerContainer, StaggerItem } from "@/shared/components/motion";
+import { analyticsService, countBy } from "@/shared/services/analytics";
+import { useCollection } from "@/shared/hooks/use-data";
+import { formatNumber } from "@/shared/utils/format";
+import { cn } from "@/shared/utils/cn";
 
 const TEAMS = [
   { value: "all", label: "All teams" },

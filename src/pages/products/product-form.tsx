@@ -1,17 +1,17 @@
 import { useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { Input } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { RadioGroup, RadioGroupItem, Label } from "@/components/ui/primitives";
-import { FormField, FormSection } from "@/components/forms/form-field";
-import { Combobox, CurrencyInput, TagInput } from "@/components/forms/inputs";
-import { RichTextEditor } from "@/components/forms/rich-text-editor";
-import { FileUpload } from "@/components/forms/file-upload";
-import { FormActions } from "@/components/crm/record-helpers";
-import { BILLING_CYCLE, PRODUCT_STATUS, toOptions } from "@/constants/status";
-import type { Product } from "@/types";
-import { formatCurrency } from "@/utils/format";
+import { Input } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { RadioGroup, RadioGroupItem, Label } from "@/shared/components/ui/primitives";
+import { FormField, FormSection } from "@/shared/components/forms/form-field";
+import { Combobox, CurrencyInput, TagInput } from "@/shared/components/forms/inputs";
+import { RichTextEditor } from "@/shared/components/forms/rich-text-editor";
+import { FileUpload } from "@/shared/components/forms/file-upload";
+import { FormActions } from "@/shared/components/crm/record-helpers";
+import { BILLING_CYCLE, PRODUCT_STATUS, toOptions } from "@/shared/constants/status";
+import type { Product } from "@/shared/types";
+import { formatCurrency } from "@/shared/utils/format";
 
 const CATEGORIES = ["Subscription", "Add-on", "Services", "Support", "Security", "Platform", "Usage"].map((c) => ({ value: c, label: c }));
 

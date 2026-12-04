@@ -1,9 +1,9 @@
 import * as React from "react";
 import { Eye, EyeOff } from "lucide-react";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { Input, type InputProps } from "@/components/ui/input";
-import { cn } from "@/utils/cn";
+import { Button } from "@/shared/components/ui/button";
+import { Input, type InputProps } from "@/shared/components/ui/input";
+import { cn } from "@/shared/utils/cn";
 
 export function AuthHeading({ title, description, icon }: { title: string; description?: React.ReactNode; icon?: React.ReactNode }) {
   return (

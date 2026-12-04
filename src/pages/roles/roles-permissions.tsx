@@ -1,22 +1,22 @@
 import { useEffect, useState } from "react";
 import { Copy, Lock, Plus, ShieldCheck, Trash2, Users } from "lucide-react";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { Input, Textarea } from "@/components/ui/input";
-import { Checkbox } from "@/components/ui/primitives";
-import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { Field } from "@/components/forms/form-field";
-import { AvatarGroup } from "@/components/crm/entity-avatar";
-import { confirm } from "@/components/ui/confirm-dialog";
-import { useCollection } from "@/hooks/use-data";
-import { roleService } from "@/services";
-import { PERMISSION_ACTIONS, PERMISSION_MODULES } from "@/mocks";
-import type { PermissionAction, PermissionModule, Role } from "@/types";
-import { titleCase } from "@/utils/format";
-import { cn } from "@/utils/cn";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Badge } from "@/shared/components/ui/badge";
+import { Input, Textarea } from "@/shared/components/ui/input";
+import { Checkbox } from "@/shared/components/ui/primitives";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/shared/components/ui/dialog";
+import { Field } from "@/shared/components/forms/form-field";
+import { AvatarGroup } from "@/shared/components/crm/entity-avatar";
+import { confirm } from "@/shared/components/ui/confirm-dialog";
+import { useCollection } from "@/shared/hooks/use-data";
+import { roleService } from '@/shared/services';
+import { PERMISSION_ACTIONS, PERMISSION_MODULES } from '@/shared/mocks';
+import type { PermissionAction, PermissionModule, Role } from "@/shared/types";
+import { titleCase } from "@/shared/utils/format";
+import { cn } from "@/shared/utils/cn";
 
 const empty = () => Object.fromEntries(PERMISSION_MODULES.map((m) => [m, [] as PermissionAction[]])) as Record<PermissionModule, PermissionAction[]>;
 

@@ -1,9 +1,9 @@
 import { Suspense } from "react";
 import { NavLink, Outlet } from "react-router-dom";
 import { Bell, Building, Lock, Palette, SlidersHorizontal, User } from "lucide-react";
-import { PageHeader } from "@/components/navigation/page-header";
-import { PageLoader } from "@/components/layout/page-loader";
-import { cn } from "@/utils/cn";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { PageLoader } from "@/shared/components/layout/page-loader";
+import { cn } from "@/shared/utils/cn";
 
 const ITEMS = [
   { href: "/settings/profile", label: "Profile", icon: User, desc: "Your personal info" },

@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
 import { Bell, CalendarX, FileSpreadsheet, Handshake, Inbox, Search, ServerCrash, Sparkles, Upload, Users, WifiOff } from "lucide-react";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { EmptyState } from "@/components/ui/empty-state";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { EmptyState } from "@/shared/components/ui/empty-state";
 
 /** Gallery of empty states to reuse across modules. */
 export function EmptyStatesPage() {

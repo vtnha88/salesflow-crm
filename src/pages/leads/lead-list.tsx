@@ -3,23 +3,23 @@ import { Link, useNavigate } from "react-router-dom";
 import type { ColumnDef } from "@tanstack/react-table";
 import { Eye, LayoutGrid, List, Pencil, Plus, Trash2, Upload, UserPlus } from "lucide-react";
 import { toast } from "sonner";
-import { PageHeader, ViewSwitcher } from "@/components/navigation/page-header";
-import { DataTable } from "@/components/tables/data-table";
-import { actionsColumn, facetFilter, selectColumn, SortableHeader } from "@/components/tables/columns";
-import { Button } from "@/components/ui/button";
+import { PageHeader, ViewSwitcher } from "@/shared/components/navigation/page-header";
+import { DataTable } from "@/shared/components/tables/data-table";
+import { actionsColumn, facetFilter, selectColumn, SortableHeader } from "@/shared/components/tables/columns";
+import { Button } from "@/shared/components/ui/button";
 import {
   DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
-import { PersonCell, OwnerCell } from "@/components/crm/cells";
-import { ScoreBar, StatusBadge } from "@/components/crm/badges";
-import { useDeleteRecords } from "@/components/crm/record-helpers";
-import { FadeIn } from "@/components/motion";
-import { LEAD_STATUS, toOptions } from "@/constants/status";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { leadService } from "@/services";
-import { SOURCES } from "@/mocks/_seed";
-import type { Lead, LeadStatus } from "@/types";
-import { formatCurrency, formatDate } from "@/utils/format";
+} from "@/shared/components/ui/dropdown-menu";
+import { PersonCell, OwnerCell } from "@/shared/components/crm/cells";
+import { ScoreBar, StatusBadge } from "@/shared/components/crm/badges";
+import { useDeleteRecords } from "@/shared/components/crm/record-helpers";
+import { FadeIn } from "@/shared/components/motion";
+import { LEAD_STATUS, toOptions } from "@/shared/constants/status";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { leadService } from '@/shared/services';
+import { SOURCES } from "@/shared/mocks/_seed";
+import type { Lead, LeadStatus } from "@/shared/types";
+import { formatCurrency, formatDate } from "@/shared/utils/format";
 
 export function LeadViewSwitcher() {
   return (

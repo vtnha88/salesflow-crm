@@ -4,10 +4,10 @@ import { useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { CheckCircle2, LockKeyhole } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { FormField } from "@/components/forms/form-field";
-import { authService } from "@/services";
-import { useDocumentTitle } from "@/hooks/use-misc";
+import { Button } from "@/shared/components/ui/button";
+import { FormField } from "@/shared/components/forms/form-field";
+import { authService } from '@/shared/services';
+import { useDocumentTitle } from "@/shared/hooks/use-misc";
 import { AuthHeading, PasswordInput, PasswordStrength } from "./auth-shared";
 
 const schema = z

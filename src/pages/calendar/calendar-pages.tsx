@@ -5,18 +5,18 @@ import {
   isToday, parseISO, startOfDay, startOfMonth, startOfWeek, subDays, subMonths, subWeeks,
 } from "date-fns";
 import { ChevronLeft, ChevronRight, Clock, MapPin, Plus } from "lucide-react";
-import { PageHeader, ViewSwitcher } from "@/components/navigation/page-header";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Calendar } from "@/components/ui/calendar";
-import { Checkbox, Label } from "@/components/ui/primitives";
-import { AvatarGroup } from "@/components/crm/entity-avatar";
-import { FadeIn } from "@/components/motion";
-import { MEETING_TYPE } from "@/constants/status";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { formatTime } from "@/utils/format";
-import { cn } from "@/utils/cn";
-import type { Meeting, MeetingType } from "@/types";
+import { PageHeader, ViewSwitcher } from "@/shared/components/navigation/page-header";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Calendar } from "@/shared/components/ui/calendar";
+import { Checkbox, Label } from "@/shared/components/ui/primitives";
+import { AvatarGroup } from "@/shared/components/crm/entity-avatar";
+import { FadeIn } from "@/shared/components/motion";
+import { MEETING_TYPE } from "@/shared/constants/status";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { formatTime } from "@/shared/utils/format";
+import { cn } from "@/shared/utils/cn";
+import type { Meeting, MeetingType } from "@/shared/types";
 import { EventDialog } from "./event-dialog";
 
 type View = "month" | "week" | "day";

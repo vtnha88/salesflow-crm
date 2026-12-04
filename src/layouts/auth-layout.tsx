@@ -1,8 +1,8 @@
 import { Suspense } from "react";
 import { Outlet } from "react-router-dom";
 import { Quote } from "lucide-react";
-import { Brand } from "@/components/layout/brand";
-import { EntityAvatar } from "@/components/crm/entity-avatar";
+import { Brand } from "@/shared/components/layout/brand";
+import { EntityAvatar } from "@/shared/components/crm/entity-avatar";
 
 function Showcase() {
   return (

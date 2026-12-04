@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { Select } from "@/components/ui/select";
-import { Field } from "@/components/forms/form-field";
-import { FadeIn } from "@/components/motion";
+import { Select } from "@/shared/components/ui/select";
+import { Field } from "@/shared/components/forms/form-field";
+import { FadeIn } from "@/shared/components/motion";
 import { SettingToggle, SettingsCard, useSave } from "./settings-card";
 
 export function GeneralSettingsPage() {

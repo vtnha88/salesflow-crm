@@ -5,11 +5,11 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { ArrowLeft, KeyRound, MailCheck } from "lucide-react";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { FormField } from "@/components/forms/form-field";
-import { authService } from "@/services";
-import { useDocumentTitle } from "@/hooks/use-misc";
+import { Button } from "@/shared/components/ui/button";
+import { Input } from "@/shared/components/ui/input";
+import { FormField } from "@/shared/components/forms/form-field";
+import { authService } from '@/shared/services';
+import { useDocumentTitle } from "@/shared/hooks/use-misc";
 import { AuthHeading } from "./auth-shared";
 
 const schema = z.object({ email: z.email("Enter the email you signed up with") });

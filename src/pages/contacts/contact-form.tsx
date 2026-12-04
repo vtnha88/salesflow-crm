@@ -1,17 +1,17 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { Input } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { RadioGroup, RadioGroupItem, Label } from "@/components/ui/primitives";
-import { FormField, FormSection } from "@/components/forms/form-field";
-import { Combobox, PhoneInput, TagInput } from "@/components/forms/inputs";
-import { FileUpload } from "@/components/forms/file-upload";
-import { FormActions } from "@/components/crm/record-helpers";
-import { CONTACT_STATUS, toOptions } from "@/constants/status";
-import { SOURCES } from "@/mocks/_seed";
-import { useEntityOptions } from "@/hooks/use-data";
-import type { Contact } from "@/types";
+import { Input } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { RadioGroup, RadioGroupItem, Label } from "@/shared/components/ui/primitives";
+import { FormField, FormSection } from "@/shared/components/forms/form-field";
+import { Combobox, PhoneInput, TagInput } from "@/shared/components/forms/inputs";
+import { FileUpload } from "@/shared/components/forms/file-upload";
+import { FormActions } from "@/shared/components/crm/record-helpers";
+import { CONTACT_STATUS, toOptions } from "@/shared/constants/status";
+import { SOURCES } from "@/shared/mocks/_seed";
+import { useEntityOptions } from "@/shared/hooks/use-data";
+import type { Contact } from "@/shared/types";
 
 export const contactSchema = z.object({
   firstName: z.string().min(1, "First name is required"),

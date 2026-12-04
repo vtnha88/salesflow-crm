@@ -1,9 +1,9 @@
 import { Suspense, useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
-import { Sidebar } from "@/components/layout/sidebar";
-import { Header } from "@/components/layout/header";
-import { CommandPalette } from "@/components/layout/command-palette";
-import { PageLoader } from "@/components/layout/page-loader";
+import { Sidebar } from "@/shared/components/layout/sidebar";
+import { Header } from "@/shared/components/layout/header";
+import { CommandPalette } from "@/shared/components/layout/command-palette";
+import { PageLoader } from "@/shared/components/layout/page-loader";
 
 /** Authenticated application shell: sidebar + header + routed content. */
 export function AppLayout() {

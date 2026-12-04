@@ -1,7 +1,7 @@
 import * as React from "react";
-import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Switch, Label } from "@/components/ui/primitives";
+import { Card } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Switch, Label } from "@/shared/components/ui/primitives";
 
 /** Section card used on every settings page. */
 export function SettingsCard({

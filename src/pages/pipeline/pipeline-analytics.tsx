@@ -1,16 +1,16 @@
 import { Link } from "react-router-dom";
 import { AlertTriangle, Gauge, Hourglass, Scale, Target } from "lucide-react";
 import { differenceInDays, parseISO } from "date-fns";
-import { PageHeader } from "@/components/navigation/page-header";
-import { ChartCard } from "@/components/charts/chart-card";
-import { AreaChart, BarChart, FunnelChart } from "@/components/charts/charts";
-import { StatCard } from "@/components/crm/stat-card";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { EntityAvatar } from "@/components/crm/entity-avatar";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { analyticsService, dealStats, pipelineByStage } from "@/services/analytics";
-import { formatCurrency } from "@/utils/format";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { ChartCard } from "@/shared/components/charts/chart-card";
+import { AreaChart, BarChart, FunnelChart } from "@/shared/components/charts/charts";
+import { StatCard } from "@/shared/components/crm/stat-card";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Badge } from "@/shared/components/ui/badge";
+import { EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { analyticsService, dealStats, pipelineByStage } from "@/shared/services/analytics";
+import { formatCurrency } from "@/shared/utils/format";
 
 export function PipelineAnalyticsPage() {
   const deals = useCollection("deals");

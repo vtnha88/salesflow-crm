@@ -1,21 +1,21 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Mail, MapPin, MoreHorizontal, Phone, Plus, Search, Upload } from "lucide-react";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { EmptyState } from "@/components/ui/empty-state";
-import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
-import { EntityAvatar } from "@/components/crm/entity-avatar";
-import { ScoreBar, StatusBadge } from "@/components/crm/badges";
-import { GridPager, GridToolbar, useDeleteRecords, usePaged } from "@/components/crm/record-helpers";
-import { LEAD_STATUS, toOptions } from "@/constants/status";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { useDebounced } from "@/hooks/use-misc";
-import { leadService } from "@/services";
-import { formatCurrency } from "@/utils/format";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Input } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { EmptyState } from "@/shared/components/ui/empty-state";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/shared/components/ui/dropdown-menu";
+import { EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { ScoreBar, StatusBadge } from "@/shared/components/crm/badges";
+import { GridPager, GridToolbar, useDeleteRecords, usePaged } from "@/shared/components/crm/record-helpers";
+import { LEAD_STATUS, toOptions } from "@/shared/constants/status";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { useDebounced } from "@/shared/hooks/use-misc";
+import { leadService } from '@/shared/services';
+import { formatCurrency } from "@/shared/utils/format";
 import { LeadViewSwitcher } from "./lead-list";
 
 const SORTS = [

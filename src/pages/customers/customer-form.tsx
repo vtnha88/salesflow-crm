@@ -1,18 +1,18 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { Input } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { FormField, FormSection } from "@/components/forms/form-field";
-import { Combobox, CurrencyInput, PhoneInput } from "@/components/forms/inputs";
-import { DatePicker } from "@/components/forms/date-pickers";
-import { Slider } from "@/components/forms/slider";
-import { FormActions } from "@/components/crm/record-helpers";
-import { CUSTOMER_STATUS, toOptions } from "@/constants/status";
-import { useEntityOptions } from "@/hooks/use-data";
-import type { Customer, CustomerPlan } from "@/types";
+import { Input } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { FormField, FormSection } from "@/shared/components/forms/form-field";
+import { Combobox, CurrencyInput, PhoneInput } from "@/shared/components/forms/inputs";
+import { DatePicker } from "@/shared/components/forms/date-pickers";
+import { Slider } from "@/shared/components/forms/slider";
+import { FormActions } from "@/shared/components/crm/record-helpers";
+import { CUSTOMER_STATUS, toOptions } from "@/shared/constants/status";
+import { useEntityOptions } from "@/shared/hooks/use-data";
+import type { Customer, CustomerPlan } from "@/shared/types";
 import { addYears } from "date-fns";
-import { cn } from "@/utils/cn";
+import { cn } from "@/shared/utils/cn";
 
 const PLANS: { value: CustomerPlan; price: string; desc: string }[] = [
   { value: "Starter", price: "$29/seat", desc: "Small teams" },

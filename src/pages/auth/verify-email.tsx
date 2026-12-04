@@ -2,9 +2,9 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { MailOpen } from "lucide-react";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { authService } from "@/services";
-import { useDocumentTitle } from "@/hooks/use-misc";
+import { Button } from "@/shared/components/ui/button";
+import { authService } from '@/shared/services';
+import { useDocumentTitle } from "@/shared/hooks/use-misc";
 import { AuthHeading, OtpInput } from "./auth-shared";
 
 export function VerifyEmailPage() {

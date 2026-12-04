@@ -35,10 +35,10 @@ import {
   PieChart as PieChartIcon,
   LineChart as LineChartIcon,
 } from "lucide-react";
-import { Card, CardHeader, CardContent, CardFooter } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/primitives";
-import { cn } from "@/utils/cn";
+import { Card, CardHeader, CardContent, CardFooter } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/shared/components/ui/primitives";
+import { cn } from "@/shared/utils/cn";
 
 /* ========== ACCORDION COMPONENT ========== */
 

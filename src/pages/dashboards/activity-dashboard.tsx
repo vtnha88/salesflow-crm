@@ -2,22 +2,22 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, CalendarClock, CheckSquare, Mail, Phone, Video } from "lucide-react";
 import { isAfter, parseISO } from "date-fns";
-import { PageHeader } from "@/components/navigation/page-header";
-import { StatCard } from "@/components/crm/stat-card";
-import { ChartCard } from "@/components/charts/chart-card";
-import { AreaChart, RadialChart } from "@/components/charts/charts";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Tabs, TabsList, TabsTrigger } from "@/components/ui/primitives";
-import { ActivityTimeline } from "@/components/crm/crm-widgets";
-import { EntityAvatar } from "@/components/crm/entity-avatar";
-import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion";
-import { MEETING_TYPE } from "@/constants/status";
-import { analyticsService } from "@/services/analytics";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { formatDate, formatTime } from "@/utils/format";
-import type { ActivityType } from "@/types";
-import { cn } from "@/utils/cn";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { StatCard } from "@/shared/components/crm/stat-card";
+import { ChartCard } from "@/shared/components/charts/chart-card";
+import { AreaChart, RadialChart } from "@/shared/components/charts/charts";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Tabs, TabsList, TabsTrigger } from "@/shared/components/ui/primitives";
+import { ActivityTimeline } from "@/shared/components/crm/crm-widgets";
+import { EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { FadeIn, StaggerContainer, StaggerItem } from "@/shared/components/motion";
+import { MEETING_TYPE } from "@/shared/constants/status";
+import { analyticsService } from "@/shared/services/analytics";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { formatDate, formatTime } from "@/shared/utils/format";
+import type { ActivityType } from "@/shared/types";
+import { cn } from "@/shared/utils/cn";
 
 const FILTERS: { value: "all" | ActivityType; label: string }[] = [
   { value: "all", label: "All" },

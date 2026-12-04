@@ -1,20 +1,20 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Download, Repeat, TrendingDown, TrendingUp, Wallet } from "lucide-react";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { ChartCard } from "@/components/charts/chart-card";
-import { AreaChart, BarList, DonutChart, StackedBarChart } from "@/components/charts/charts";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Progress } from "@/components/ui/primitives";
-import { TrendBadge, StatCard } from "@/components/crm/stat-card";
-import { CompanyLogo } from "@/components/crm/entity-avatar";
-import { StatusBadge } from "@/components/crm/badges";
-import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion";
-import { analyticsService } from "@/services/analytics";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { formatCurrency } from "@/utils/format";
-import { downloadCsv, toCsv } from "@/utils/csv";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { ChartCard } from "@/shared/components/charts/chart-card";
+import { AreaChart, BarList, DonutChart, StackedBarChart } from "@/shared/components/charts/charts";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Progress } from "@/shared/components/ui/primitives";
+import { TrendBadge, StatCard } from "@/shared/components/crm/stat-card";
+import { CompanyLogo } from "@/shared/components/crm/entity-avatar";
+import { StatusBadge } from "@/shared/components/crm/badges";
+import { FadeIn, StaggerContainer, StaggerItem } from "@/shared/components/motion";
+import { analyticsService } from "@/shared/services/analytics";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { formatCurrency } from "@/shared/utils/format";
+import { downloadCsv, toCsv } from "@/shared/utils/csv";
 
 export function RevenueDashboardPage() {
   const monthly = analyticsService.monthlyRevenue();

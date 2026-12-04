@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { Checkbox, RadioGroup, RadioGroupItem, Label } from "@/components/ui/primitives";
-import { FadeIn } from "@/components/motion";
+import { Checkbox, RadioGroup, RadioGroupItem, Label } from "@/shared/components/ui/primitives";
+import { FadeIn } from "@/shared/components/motion";
 import { SettingToggle, SettingsCard, useSave } from "./settings-card";
 
 const EVENTS = [

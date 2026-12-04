@@ -3,20 +3,20 @@ import { Link, useNavigate } from "react-router-dom";
 import type { ColumnDef } from "@tanstack/react-table";
 import { Archive, Copy, Eye, LayoutGrid, List, Package, Pencil, Plus, Trash2 } from "lucide-react";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { DataTable } from "@/components/tables/data-table";
-import { actionsColumn, facetFilter, selectColumn, SortableHeader } from "@/components/tables/columns";
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Tabs, TabsList, TabsTrigger } from "@/components/ui/primitives";
-import { StatusBadge } from "@/components/crm/badges";
-import { useDeleteRecords } from "@/components/crm/record-helpers";
-import { FadeIn } from "@/components/motion";
-import { BILLING_CYCLE, PRODUCT_STATUS, toOptions } from "@/constants/status";
-import { useCollection } from "@/hooks/use-data";
-import { productService } from "@/services";
-import type { Product } from "@/types";
-import { formatCurrency, formatNumber } from "@/utils/format";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { DataTable } from "@/shared/components/tables/data-table";
+import { actionsColumn, facetFilter, selectColumn, SortableHeader } from "@/shared/components/tables/columns";
+import { Button } from "@/shared/components/ui/button";
+import { Card } from "@/shared/components/ui/card";
+import { Tabs, TabsList, TabsTrigger } from "@/shared/components/ui/primitives";
+import { StatusBadge } from "@/shared/components/crm/badges";
+import { useDeleteRecords } from "@/shared/components/crm/record-helpers";
+import { FadeIn } from "@/shared/components/motion";
+import { BILLING_CYCLE, PRODUCT_STATUS, toOptions } from "@/shared/constants/status";
+import { useCollection } from "@/shared/hooks/use-data";
+import { productService } from '@/shared/services';
+import type { Product } from "@/shared/types";
+import { formatCurrency, formatNumber } from "@/shared/utils/format";
 
 export function ProductThumb({ product, size = "md" }: { product: Pick<Product, "name" | "hue">; size?: "md" | "lg" }) {
   return (

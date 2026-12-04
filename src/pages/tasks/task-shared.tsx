@@ -1,5 +1,5 @@
 import { LayoutGrid, List } from "lucide-react";
-import { ViewSwitcher } from "@/components/navigation/page-header";
+import { ViewSwitcher } from "@/shared/components/navigation/page-header";
 
 export function TaskViewSwitcher() {
   return (

@@ -2,18 +2,18 @@ import * as React from "react";
 import { NavLink } from "react-router-dom";
 import { CalendarClock, Download, Printer } from "lucide-react";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Select } from "@/components/ui/select";
-import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { Input } from "@/components/ui/input";
-import { Checkbox, Label } from "@/components/ui/primitives";
-import { Field } from "@/components/forms/form-field";
-import { DateRangePicker, useDateRange } from "@/components/forms/date-pickers";
-import { TrendBadge } from "@/components/crm/stat-card";
-import { downloadCsv, toCsv } from "@/utils/csv";
-import { cn } from "@/utils/cn";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Button } from "@/shared/components/ui/button";
+import { Card } from "@/shared/components/ui/card";
+import { Select } from "@/shared/components/ui/select";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/shared/components/ui/dialog";
+import { Input } from "@/shared/components/ui/input";
+import { Checkbox, Label } from "@/shared/components/ui/primitives";
+import { Field } from "@/shared/components/forms/form-field";
+import { DateRangePicker, useDateRange } from "@/shared/components/forms/date-pickers";
+import { TrendBadge } from "@/shared/components/crm/stat-card";
+import { downloadCsv, toCsv } from "@/shared/utils/csv";
+import { cn } from "@/shared/utils/cn";
 
 const REPORTS = [
   { href: "/reports/sales", label: "Sales" },

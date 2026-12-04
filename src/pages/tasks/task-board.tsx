@@ -2,16 +2,16 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Plus } from "lucide-react";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Button } from "@/components/ui/button";
-import { Select } from "@/components/ui/select";
-import { KanbanBoard } from "@/components/crm/kanban";
-import { TaskCard } from "@/components/crm/crm-widgets";
-import { FadeIn } from "@/components/motion";
-import { TASK_STATUS } from "@/constants/status";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { taskService } from "@/services";
-import type { Task, TaskStatus } from "@/types";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Button } from "@/shared/components/ui/button";
+import { Select } from "@/shared/components/ui/select";
+import { KanbanBoard } from "@/shared/components/crm/kanban";
+import { TaskCard } from "@/shared/components/crm/crm-widgets";
+import { FadeIn } from "@/shared/components/motion";
+import { TASK_STATUS } from "@/shared/constants/status";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { taskService } from '@/shared/services';
+import type { Task, TaskStatus } from "@/shared/types";
 import { TaskViewSwitcher } from "./task-shared";
 
 export function TaskBoardPage() {

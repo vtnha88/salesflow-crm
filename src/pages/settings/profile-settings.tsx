@@ -4,15 +4,15 @@ import { z } from "zod";
 import { toast } from "sonner";
 import { Camera, Trash2 } from "lucide-react";
 import { useRef } from "react";
-import { Button } from "@/components/ui/button";
-import { Input, Textarea } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { FormField } from "@/components/forms/form-field";
-import { PhoneInput } from "@/components/forms/inputs";
-import { EntityAvatar } from "@/components/crm/entity-avatar";
-import { FadeIn } from "@/components/motion";
-import { useCurrentUser } from "@/hooks/use-data";
-import { userService } from "@/services";
+import { Button } from "@/shared/components/ui/button";
+import { Input, Textarea } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { FormField } from "@/shared/components/forms/form-field";
+import { PhoneInput } from "@/shared/components/forms/inputs";
+import { EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { FadeIn } from "@/shared/components/motion";
+import { useCurrentUser } from "@/shared/hooks/use-data";
+import { userService } from '@/shared/services';
 import { SettingsCard } from "./settings-card";
 
 const schema = z.object({

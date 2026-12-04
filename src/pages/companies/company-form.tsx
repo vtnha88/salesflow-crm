@@ -1,15 +1,15 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { Input, Textarea } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { FormField, FormSection } from "@/components/forms/form-field";
-import { Combobox, CurrencyInput, PhoneInput, TagInput } from "@/components/forms/inputs";
-import { FormActions } from "@/components/crm/record-helpers";
-import { COMPANY_STATUS, toOptions } from "@/constants/status";
-import { INDUSTRIES } from "@/mocks/_seed";
-import { useEntityOptions } from "@/hooks/use-data";
-import type { Company } from "@/types";
+import { Input, Textarea } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { FormField, FormSection } from "@/shared/components/forms/form-field";
+import { Combobox, CurrencyInput, PhoneInput, TagInput } from "@/shared/components/forms/inputs";
+import { FormActions } from "@/shared/components/crm/record-helpers";
+import { COMPANY_STATUS, toOptions } from "@/shared/constants/status";
+import { INDUSTRIES } from "@/shared/mocks/_seed";
+import { useEntityOptions } from "@/shared/hooks/use-data";
+import type { Company } from "@/shared/types";
 
 export const companySchema = z.object({
   name: z.string().min(2, "Company name is required"),

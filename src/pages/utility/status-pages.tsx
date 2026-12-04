@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 import { CheckCircle2, Clock, Rocket, Wrench } from "lucide-react";
 import { addDays, addHours, differenceInSeconds } from "date-fns";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Brand } from "@/components/layout/brand";
-import { useDocumentTitle } from "@/hooks/use-misc";
+import { Button } from "@/shared/components/ui/button";
+import { Input } from "@/shared/components/ui/input";
+import { Brand } from "@/shared/components/layout/brand";
+import { useDocumentTitle } from "@/shared/hooks/use-misc";
 
 function useCountdown(target: Date) {
   const [now, setNow] = useState(new Date());

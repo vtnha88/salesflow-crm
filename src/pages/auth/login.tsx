@@ -4,13 +4,13 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Checkbox, Label } from "@/components/ui/primitives";
-import { Alert } from "@/components/ui/feedback";
-import { FormField } from "@/components/forms/form-field";
-import { authService } from "@/services";
-import { useDocumentTitle } from "@/hooks/use-misc";
+import { Button } from "@/shared/components/ui/button";
+import { Input } from "@/shared/components/ui/input";
+import { Checkbox, Label } from "@/shared/components/ui/primitives";
+import { Alert } from "@/shared/components/ui/feedback";
+import { FormField } from "@/shared/components/forms/form-field";
+import { authService } from '@/shared/services';
+import { useDocumentTitle } from "@/shared/hooks/use-misc";
 import { AuthHeading, PasswordInput, SocialButtons } from "./auth-shared";
 
 const schema = z.object({

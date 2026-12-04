@@ -4,19 +4,19 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { toast } from "sonner";
 import { addDays } from "date-fns";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card } from "@/components/ui/card";
-import { Input, Textarea } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { FormField, FormSection } from "@/components/forms/form-field";
-import { Combobox, TagInput } from "@/components/forms/inputs";
-import { DatePicker } from "@/components/forms/date-pickers";
-import { FormActions } from "@/components/crm/record-helpers";
-import { PRIORITY, TASK_STATUS, toOptions } from "@/constants/status";
-import { useCollection, useEntityOptions } from "@/hooks/use-data";
-import { taskService } from "@/services";
-import type { TaskStatus } from "@/types";
-import { cn } from "@/utils/cn";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card } from "@/shared/components/ui/card";
+import { Input, Textarea } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { FormField, FormSection } from "@/shared/components/forms/form-field";
+import { Combobox, TagInput } from "@/shared/components/forms/inputs";
+import { DatePicker } from "@/shared/components/forms/date-pickers";
+import { FormActions } from "@/shared/components/crm/record-helpers";
+import { PRIORITY, TASK_STATUS, toOptions } from "@/shared/constants/status";
+import { useCollection, useEntityOptions } from "@/shared/hooks/use-data";
+import { taskService } from '@/shared/services';
+import type { TaskStatus } from "@/shared/types";
+import { cn } from "@/shared/utils/cn";
 
 const schema = z.object({
   title: z.string().min(3, "Give the task a clear title"),

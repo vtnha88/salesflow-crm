@@ -1,21 +1,21 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Globe, MapPin, Plus, Search, Users } from "lucide-react";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { EmptyState } from "@/components/ui/empty-state";
-import { AvatarGroup, CompanyLogo } from "@/components/crm/entity-avatar";
-import { StatusBadge } from "@/components/crm/badges";
-import { GridPager, GridToolbar, usePaged } from "@/components/crm/record-helpers";
-import { COMPANY_STATUS, toOptions } from "@/constants/status";
-import { INDUSTRIES } from "@/mocks/_seed";
-import { contactName } from "@/mocks";
-import { useCollection } from "@/hooks/use-data";
-import { useDebounced } from "@/hooks/use-misc";
-import { formatCurrency, formatNumber } from "@/utils/format";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Input } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { EmptyState } from "@/shared/components/ui/empty-state";
+import { AvatarGroup, CompanyLogo } from "@/shared/components/crm/entity-avatar";
+import { StatusBadge } from "@/shared/components/crm/badges";
+import { GridPager, GridToolbar, usePaged } from "@/shared/components/crm/record-helpers";
+import { COMPANY_STATUS, toOptions } from "@/shared/constants/status";
+import { INDUSTRIES } from "@/shared/mocks/_seed";
+import { contactName } from '@/shared/mocks';
+import { useCollection } from "@/shared/hooks/use-data";
+import { useDebounced } from "@/shared/hooks/use-misc";
+import { formatCurrency, formatNumber } from "@/shared/utils/format";
 import { CompanyViewSwitcher } from "./company-list";
 
 export function CompanyGridPage() {

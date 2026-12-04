@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { Check, CreditCard, Download, RotateCcw } from "lucide-react";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { Input } from "@/components/ui/input";
-import { Progress } from "@/components/ui/primitives";
-import { Field } from "@/components/forms/form-field";
-import { confirm } from "@/components/ui/confirm-dialog";
-import { FadeIn } from "@/components/motion";
-import { useDataStore } from "@/stores/data-store";
-import { useCollection } from "@/hooks/use-data";
-import { downloadCsv, toCsv } from "@/utils/csv";
+import { Button } from "@/shared/components/ui/button";
+import { Badge } from "@/shared/components/ui/badge";
+import { Input } from "@/shared/components/ui/input";
+import { Progress } from "@/shared/components/ui/primitives";
+import { Field } from "@/shared/components/forms/form-field";
+import { confirm } from "@/shared/components/ui/confirm-dialog";
+import { FadeIn } from "@/shared/components/motion";
+import { useDataStore } from "@/shared/stores/data-store";
+import { useCollection } from "@/shared/hooks/use-data";
+import { downloadCsv, toCsv } from "@/shared/utils/csv";
 import { SettingsCard } from "./settings-card";
 
 export function AccountSettingsPage() {

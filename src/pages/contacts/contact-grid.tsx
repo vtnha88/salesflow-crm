@@ -1,21 +1,21 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Link2, Mail, Phone, Plus, Search } from "lucide-react";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { EmptyState } from "@/components/ui/empty-state";
-import { Tooltip } from "@/components/ui/primitives";
-import { CompanyLogo, EntityAvatar } from "@/components/crm/entity-avatar";
-import { StatusBadge } from "@/components/crm/badges";
-import { GridPager, GridToolbar, usePaged } from "@/components/crm/record-helpers";
-import { CONTACT_STATUS, toOptions } from "@/constants/status";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { useDebounced } from "@/hooks/use-misc";
-import { contactName } from "@/mocks";
-import { formatRelative } from "@/utils/format";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Input } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { EmptyState } from "@/shared/components/ui/empty-state";
+import { Tooltip } from "@/shared/components/ui/primitives";
+import { CompanyLogo, EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { StatusBadge } from "@/shared/components/crm/badges";
+import { GridPager, GridToolbar, usePaged } from "@/shared/components/crm/record-helpers";
+import { CONTACT_STATUS, toOptions } from "@/shared/constants/status";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { useDebounced } from "@/shared/hooks/use-misc";
+import { contactName } from '@/shared/mocks';
+import { formatRelative } from "@/shared/utils/format";
 import { ContactViewSwitcher } from "./contact-list";
 
 export function ContactGridPage() {

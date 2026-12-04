@@ -1,17 +1,17 @@
 import { useMemo, useState } from "react";
 import { Search, Trophy } from "lucide-react";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
-import { Tabs, TabsList, TabsTrigger } from "@/components/ui/primitives";
-import { EmptyState } from "@/components/ui/empty-state";
-import { SalesRepCard } from "@/components/crm/crm-widgets";
-import { EntityAvatar } from "@/components/crm/entity-avatar";
-import { InviteMemberDialog } from "@/components/crm/invite-member-dialog";
-import { useCollection } from "@/hooks/use-data";
-import { leaderboard } from "@/services/analytics";
-import { formatCurrency } from "@/utils/format";
-import { cn } from "@/utils/cn";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Input } from "@/shared/components/ui/input";
+import { Tabs, TabsList, TabsTrigger } from "@/shared/components/ui/primitives";
+import { EmptyState } from "@/shared/components/ui/empty-state";
+import { SalesRepCard } from "@/shared/components/crm/crm-widgets";
+import { EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { InviteMemberDialog } from "@/shared/components/crm/invite-member-dialog";
+import { useCollection } from "@/shared/hooks/use-data";
+import { leaderboard } from "@/shared/services/analytics";
+import { formatCurrency } from "@/shared/utils/format";
+import { cn } from "@/shared/utils/cn";
 
 const TEAMS = ["All", "Enterprise", "Mid-Market", "SMB", "Customer Success", "Operations"];
 

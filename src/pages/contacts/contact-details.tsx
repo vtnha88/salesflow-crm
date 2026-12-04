@@ -1,21 +1,21 @@
 import { Link, useParams } from "react-router-dom";
 import { Building2, Calendar, Link2, Mail, MapPin, Pencil, Phone, Trash2 } from "lucide-react";
-import { DetailCrumbs } from "@/components/navigation/page-header";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Separator, Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/primitives";
-import { FadeIn } from "@/components/motion";
-import { CompanyLogo, EntityAvatar } from "@/components/crm/entity-avatar";
-import { ActivityTimeline, DealCard, DetailList, NotesPanel } from "@/components/crm/crm-widgets";
-import { StatusBadge } from "@/components/crm/badges";
-import { TagList } from "@/components/crm/cells";
-import { RecordNotFound, useDeleteRecords } from "@/components/crm/record-helpers";
-import { LogActivityDialog } from "@/components/crm/log-activity-dialog";
-import { EmptyState } from "@/components/ui/empty-state";
-import { useCollection, useCurrentUser, useLookup, useRecord } from "@/hooks/use-data";
-import { contactService } from "@/services";
-import { contactName } from "@/mocks";
-import { formatCurrency, formatDate, formatRelative } from "@/utils/format";
+import { DetailCrumbs } from "@/shared/components/navigation/page-header";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Separator, Tabs, TabsContent, TabsList, TabsTrigger } from "@/shared/components/ui/primitives";
+import { FadeIn } from "@/shared/components/motion";
+import { CompanyLogo, EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { ActivityTimeline, DealCard, DetailList, NotesPanel } from "@/shared/components/crm/crm-widgets";
+import { StatusBadge } from "@/shared/components/crm/badges";
+import { TagList } from "@/shared/components/crm/cells";
+import { RecordNotFound, useDeleteRecords } from "@/shared/components/crm/record-helpers";
+import { LogActivityDialog } from "@/shared/components/crm/log-activity-dialog";
+import { EmptyState } from "@/shared/components/ui/empty-state";
+import { useCollection, useCurrentUser, useLookup, useRecord } from "@/shared/hooks/use-data";
+import { contactService } from '@/shared/services';
+import { contactName } from '@/shared/mocks';
+import { formatCurrency, formatDate, formatRelative } from "@/shared/utils/format";
 
 export function ContactDetailsPage() {
   const { id } = useParams();

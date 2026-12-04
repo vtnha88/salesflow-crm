@@ -2,20 +2,20 @@ import { useMemo } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import type { ColumnDef } from "@tanstack/react-table";
 import { Eye, Globe, LayoutGrid, List, Pencil, Plus, Trash2 } from "lucide-react";
-import { PageHeader, ViewSwitcher } from "@/components/navigation/page-header";
-import { DataTable } from "@/components/tables/data-table";
-import { actionsColumn, facetFilter, selectColumn, SortableHeader } from "@/components/tables/columns";
-import { Button } from "@/components/ui/button";
-import { CompanyCell, OwnerCell } from "@/components/crm/cells";
-import { StatusBadge } from "@/components/crm/badges";
-import { useDeleteRecords } from "@/components/crm/record-helpers";
-import { FadeIn } from "@/components/motion";
-import { COMPANY_STATUS, toOptions } from "@/constants/status";
-import { INDUSTRIES } from "@/mocks/_seed";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { companyService } from "@/services";
-import type { Company } from "@/types";
-import { formatCurrency, formatNumber } from "@/utils/format";
+import { PageHeader, ViewSwitcher } from "@/shared/components/navigation/page-header";
+import { DataTable } from "@/shared/components/tables/data-table";
+import { actionsColumn, facetFilter, selectColumn, SortableHeader } from "@/shared/components/tables/columns";
+import { Button } from "@/shared/components/ui/button";
+import { CompanyCell, OwnerCell } from "@/shared/components/crm/cells";
+import { StatusBadge } from "@/shared/components/crm/badges";
+import { useDeleteRecords } from "@/shared/components/crm/record-helpers";
+import { FadeIn } from "@/shared/components/motion";
+import { COMPANY_STATUS, toOptions } from "@/shared/constants/status";
+import { INDUSTRIES } from "@/shared/mocks/_seed";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { companyService } from '@/shared/services';
+import type { Company } from "@/shared/types";
+import { formatCurrency, formatNumber } from "@/shared/utils/format";
 
 export function CompanyViewSwitcher() {
   return (

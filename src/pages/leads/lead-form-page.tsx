@@ -1,11 +1,11 @@
 import { useNavigate, useParams } from "react-router-dom";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card } from "@/components/ui/card";
-import { RecordNotFound } from "@/components/crm/record-helpers";
-import { useRecord } from "@/hooks/use-data";
-import { leadService } from "@/services";
-import { CURRENT_USER_ID } from "@/mocks";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card } from "@/shared/components/ui/card";
+import { RecordNotFound } from "@/shared/components/crm/record-helpers";
+import { useRecord } from "@/shared/hooks/use-data";
+import { leadService } from '@/shared/services';
+import { CURRENT_USER_ID } from '@/shared/mocks';
 import { LeadForm } from "./lead-form";
 
 export function LeadCreatePage() {

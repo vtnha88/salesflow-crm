@@ -5,14 +5,14 @@ import { z } from "zod";
 import { toast } from "sonner";
 import { KeyRound, Laptop, ShieldCheck, Smartphone } from "lucide-react";
 import { subDays, subHours } from "date-fns";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { Input } from "@/components/ui/input";
-import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { FormField, Field } from "@/components/forms/form-field";
-import { FadeIn } from "@/components/motion";
+import { Button } from "@/shared/components/ui/button";
+import { Badge } from "@/shared/components/ui/badge";
+import { Input } from "@/shared/components/ui/input";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/shared/components/ui/dialog";
+import { FormField, Field } from "@/shared/components/forms/form-field";
+import { FadeIn } from "@/shared/components/motion";
 import { PasswordStrength } from "@/pages/auth/auth-shared";
-import { formatRelative } from "@/utils/format";
+import { formatRelative } from "@/shared/utils/format";
 import { SettingToggle, SettingsCard } from "./settings-card";
 
 const schema = z

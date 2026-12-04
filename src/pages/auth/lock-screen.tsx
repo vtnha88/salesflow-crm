@@ -3,12 +3,12 @@ import { Link, useNavigate } from "react-router-dom";
 import { ArrowRight, Lock } from "lucide-react";
 import { format } from "date-fns";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { EntityAvatar } from "@/components/crm/entity-avatar";
-import { Brand } from "@/components/layout/brand";
-import { useCurrentUser } from "@/hooks/use-data";
-import { useDocumentTitle } from "@/hooks/use-misc";
-import { authService } from "@/services";
+import { Button } from "@/shared/components/ui/button";
+import { EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { Brand } from "@/shared/components/layout/brand";
+import { useCurrentUser } from "@/shared/hooks/use-data";
+import { useDocumentTitle } from "@/shared/hooks/use-misc";
+import { authService } from '@/shared/services';
 import { PasswordInput } from "./auth-shared";
 
 export function LockScreenPage() {

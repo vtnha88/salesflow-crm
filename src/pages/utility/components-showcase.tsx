@@ -2,34 +2,34 @@ import * as React from "react";
 import { useState } from "react";
 import { Bell, Download, Heart, Info, Mail, Plus, Settings, Trash2, Palette } from "lucide-react";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { Input, Textarea } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { Alert } from "@/components/ui/feedback";
-import { EmptyState } from "@/components/ui/empty-state";
-import { confirm } from "@/components/ui/confirm-dialog";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Badge } from "@/shared/components/ui/badge";
+import { Input, Textarea } from "@/shared/components/ui/input";
+import { Select } from "@/shared/components/ui/select";
+import { Alert } from "@/shared/components/ui/feedback";
+import { EmptyState } from "@/shared/components/ui/empty-state";
+import { confirm } from "@/shared/components/ui/confirm-dialog";
 import {
   Checkbox, Kbd, Label, Popover, PopoverContent, PopoverTrigger, Progress, RadioGroup, RadioGroupItem, Skeleton, Switch, Tabs,
   TabsContent, TabsList, TabsTrigger, Tooltip,
-} from "@/components/ui/primitives";
-import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
-import { Sheet, SheetBody, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
-import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
-import { Field } from "@/components/forms/form-field";
-import { Combobox, CurrencyInput, MultiSelect, PhoneInput, TagInput } from "@/components/forms/inputs";
-import { DatePicker, DateRangePicker, useDateRange } from "@/components/forms/date-pickers";
-import { RichTextEditor } from "@/components/forms/rich-text-editor";
-import { FileUpload } from "@/components/forms/file-upload";
-import { Slider } from "@/components/forms/slider";
-import { AreaChart, BarChart, ComparisonChart, DonutChart, FunnelChart, LineChart, PieChart, ProgressRing, RadialChart, StackedBarChart } from "@/components/charts/charts";
-import { ChartCard } from "@/components/charts/chart-card";
-import { StatCard } from "@/components/crm/stat-card";
-import { AvatarGroup, CompanyLogo, EntityAvatar } from "@/components/crm/entity-avatar";
-import { LeadStatusBadge, PriorityBadge, ScoreBar, StatusBadge } from "@/components/crm/badges";
-import { ActivityTimeline, ContactInfoCard, DealCard, NotesPanel, ProfileHeader, SalesRepCard, TaskCard } from "@/components/crm/crm-widgets";
+} from "@/shared/components/ui/primitives";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from "@/shared/components/ui/dialog";
+import { Sheet, SheetBody, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle, SheetTrigger } from "@/shared/components/ui/sheet";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "@/shared/components/ui/dropdown-menu";
+import { Field } from "@/shared/components/forms/form-field";
+import { Combobox, CurrencyInput, MultiSelect, PhoneInput, TagInput } from "@/shared/components/forms/inputs";
+import { DatePicker, DateRangePicker, useDateRange } from "@/shared/components/forms/date-pickers";
+import { RichTextEditor } from "@/shared/components/forms/rich-text-editor";
+import { FileUpload } from "@/shared/components/forms/file-upload";
+import { Slider } from "@/shared/components/forms/slider";
+import { AreaChart, BarChart, ComparisonChart, DonutChart, FunnelChart, LineChart, PieChart, ProgressRing, RadialChart, StackedBarChart } from "@/shared/components/charts/charts";
+import { ChartCard } from "@/shared/components/charts/chart-card";
+import { StatCard } from "@/shared/components/crm/stat-card";
+import { AvatarGroup, CompanyLogo, EntityAvatar } from "@/shared/components/crm/entity-avatar";
+import { LeadStatusBadge, PriorityBadge, ScoreBar, StatusBadge } from "@/shared/components/crm/badges";
+import { ActivityTimeline, ContactInfoCard, DealCard, NotesPanel, ProfileHeader, SalesRepCard, TaskCard } from "@/shared/components/crm/crm-widgets";
 import {
   ReactTableExample,
   ReactTableNoFiltersNoSorting,
@@ -45,11 +45,11 @@ import {
   AntTableNested,
   AntTableExpandable,
   TableComparisonSection,
-} from "@/components/tables/table-comparison";
+} from "@/shared/components/tables/table-comparison";
 import { Accordion, CardExamples, IconExamples, TabsExamples, CSSUtilitiesExamples } from "./component-examples";
-import { useCollection, useCurrentUser, useEntityOptions, useLookup } from "@/hooks/use-data";
-import { analyticsService } from "@/services/analytics";
-import { formatCurrency } from "@/utils/format";
+import { useCollection, useCurrentUser, useEntityOptions, useLookup } from "@/shared/hooks/use-data";
+import { analyticsService } from "@/shared/services/analytics";
+import { formatCurrency } from "@/shared/utils/format";
 
 function Section({ title, description, children }: { title: string; description?: string; children: React.ReactNode }) {
   return (

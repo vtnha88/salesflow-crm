@@ -1,21 +1,21 @@
 import { Link, useParams } from "react-router-dom";
 import { Check, Pencil, Trash2 } from "lucide-react";
 import { format, subMonths } from "date-fns";
-import { DetailCrumbs } from "@/components/navigation/page-header";
-import { Card, CardHeader } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { StatusBadge } from "@/components/crm/badges";
-import { FadeIn } from "@/components/motion";
-import { CompanyLogo } from "@/components/crm/entity-avatar";
-import { DetailList } from "@/components/crm/crm-widgets";
-import { RecordNotFound, useDeleteRecords } from "@/components/crm/record-helpers";
-import { ChartCard } from "@/components/charts/chart-card";
-import { BarChart } from "@/components/charts/charts";
-import { BILLING_CYCLE } from "@/constants/status";
-import { useCollection, useLookup, useRecord } from "@/hooks/use-data";
-import { productService } from "@/services";
-import { formatCurrency, formatDate, formatNumber } from "@/utils/format";
+import { DetailCrumbs } from "@/shared/components/navigation/page-header";
+import { Card, CardHeader } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Badge } from "@/shared/components/ui/badge";
+import { StatusBadge } from "@/shared/components/crm/badges";
+import { FadeIn } from "@/shared/components/motion";
+import { CompanyLogo } from "@/shared/components/crm/entity-avatar";
+import { DetailList } from "@/shared/components/crm/crm-widgets";
+import { RecordNotFound, useDeleteRecords } from "@/shared/components/crm/record-helpers";
+import { ChartCard } from "@/shared/components/charts/chart-card";
+import { BarChart } from "@/shared/components/charts/charts";
+import { BILLING_CYCLE } from "@/shared/constants/status";
+import { useCollection, useLookup, useRecord } from "@/shared/hooks/use-data";
+import { productService } from '@/shared/services';
+import { formatCurrency, formatDate, formatNumber } from "@/shared/utils/format";
 import { ProductThumb } from "./product-list";
 
 export function ProductDetailsPage() {

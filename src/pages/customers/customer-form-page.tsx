@@ -1,10 +1,10 @@
 import { useNavigate, useParams } from "react-router-dom";
 import { toast } from "sonner";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card } from "@/components/ui/card";
-import { RecordNotFound } from "@/components/crm/record-helpers";
-import { useRecord } from "@/hooks/use-data";
-import { customerService } from "@/services";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card } from "@/shared/components/ui/card";
+import { RecordNotFound } from "@/shared/components/crm/record-helpers";
+import { useRecord } from "@/shared/hooks/use-data";
+import { customerService } from '@/shared/services';
 import { CustomerForm } from "./customer-form";
 
 export function CustomerCreatePage() {

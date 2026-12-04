@@ -2,17 +2,17 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { List } from "lucide-react";
 import { format, isToday, isYesterday, parseISO } from "date-fns";
-import { PageHeader } from "@/components/navigation/page-header";
-import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Select } from "@/components/ui/select";
-import { EmptyState } from "@/components/ui/empty-state";
-import { ActivityTimeline } from "@/components/crm/crm-widgets";
-import { ACTIVITY_TYPE } from "@/constants/status";
-import { useCollection, useLookup } from "@/hooks/use-data";
-import { countBy } from "@/services/analytics";
-import { cn } from "@/utils/cn";
-import type { ActivityType } from "@/types";
+import { PageHeader } from "@/shared/components/navigation/page-header";
+import { Card } from "@/shared/components/ui/card";
+import { Button } from "@/shared/components/ui/button";
+import { Select } from "@/shared/components/ui/select";
+import { EmptyState } from "@/shared/components/ui/empty-state";
+import { ActivityTimeline } from "@/shared/components/crm/crm-widgets";
+import { ACTIVITY_TYPE } from "@/shared/constants/status";
+import { useCollection, useLookup } from "@/shared/hooks/use-data";
+import { countBy } from "@/shared/services/analytics";
+import { cn } from "@/shared/utils/cn";
+import type { ActivityType } from "@/shared/types";
 
 const dayLabel = (iso: string) => {
   const d = parseISO(iso);

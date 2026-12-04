@@ -1,10 +1,10 @@
 import { Link, useNavigate } from "react-router-dom";
 import { ArrowLeft, Home, LifeBuoy, RefreshCw, Search } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Brand } from "@/components/layout/brand";
-import { useDocumentTitle } from "@/hooks/use-misc";
-import { useLayoutStore } from "@/stores/ui-store";
-import { APP_CONFIG } from "@/constants/app";
+import { Button } from "@/shared/components/ui/button";
+import { Brand } from "@/shared/components/layout/brand";
+import { useDocumentTitle } from "@/shared/hooks/use-misc";
+import { useLayoutStore } from "@/shared/stores/ui-store";
+import { APP_CONFIG } from "@/shared/constants/app";
 
 function ErrorShell({ code, title, description, children }: { code: string; title: string; description: string; children: React.ReactNode }) {
   return (

@@ -1,8 +1,8 @@
 import { RouterProvider } from "react-router-dom";
 import { Toaster } from "sonner";
-import { TooltipProvider } from "@/components/ui/primitives";
-import { ConfirmDialogHost } from "@/components/ui/confirm-dialog";
-import { useApplyTheme, useResolvedTheme } from "@/hooks/use-theme";
+import { TooltipProvider } from "@/shared/components/ui/primitives";
+import { ConfirmDialogHost } from "@/shared/components/ui/confirm-dialog";
+import { useApplyTheme, useResolvedTheme } from "@/shared/hooks/use-theme";
 import { router } from "@/routes";
 
 /** Root component: global providers, theme, toasts and confirm dialog. */
